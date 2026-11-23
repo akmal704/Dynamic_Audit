@@ -16,7 +16,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
-const read = (p) => readFileSync(join(ROOT, p), 'utf8');
+// Normalise CRLF: git on Windows may check sources out with CRLF, and the
+// head/strip regexes below expect "\n" line ends.
+const read = (p) => readFileSync(join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
 const write = (p, s) => { mkdirSync(dirname(join(ROOT, p)), { recursive: true }); writeFileSync(join(ROOT, p), s); };
 
 const BASE = 'https://dynamicaudit.uz';
