@@ -400,6 +400,17 @@ const BLOG_POSTS = [
     },
   },
   {
+    path: 'blog/how-to-choose-audit-firm-uzbekistan.html',
+    ru: {
+      title: 'Как выбрать аудиторскую компанию в Узбекистане | Dynamic Audit',
+      desc: '10 вопросов аудитору до подписания договора: право на аудит, независимость, команда, сроки, цена. Тревожные сигналы и что должно быть в договоре.',
+    },
+    uz: {
+      title: "O'zbekistonda auditorlik kompaniyasini qanday tanlash kerak | Dynamic Audit",
+      desc: "Shartnomadan oldin auditorga 10 ta savol: audit huquqi, mustaqillik, jamoa, muddat va narx. Xavotirli belgilar va yaxshi shartnomada nima bo'lishi kerak.",
+    },
+  },
+  {
     path: 'blog/opoi-ifrs-transition-2027.html',
     ru: {
       title: 'ОПОИ и МСФО с 2027 года: чек-лист перехода | Dynamic Audit',
